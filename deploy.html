@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deployment Centre | ZeroStack</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="zerostack.css">
+</head>
+<body>
+
+<header>
+    <nav class="container navshell">
+        <a class="brand" href="zerostack.html">
+            <span class="mark">Z/</span>ZeroStack<span class="accent">.</span>
+        </a>
+
+        <div class="navlinks">
+            <a href="zerostack.html">Home</a>
+            <a href="tools.html">Tools</a>
+            <a href="stacks.html">Stacks</a>
+            <a href="roadmaps.html">Roadmaps</a>
+            <a href="deploy.html" aria-current="page">Deploy</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <a class="navcta" href="tools.html">Explore tools ↗</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="page-head">
+        <span class="eyebrow">04 / DEPLOYMENT CENTRE</span>
+        <h1>From localhost<br><span class="accent">to the world.</span></h1>
+        <p>
+            Prepare, test and publish your project using
+            suitable hosting platforms and professional deployment practices.
+        </p>
+    </section>
+
+    <!-- PRE-LAUNCH CHECKLIST -->
+
+    <section class="section pt-3">
+
+        <span class="eyebrow">STEP 01 / PREPARE</span>
+        <h2>Pre-launch checklist</h2>
+
+        <div class="row g-4">
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+                    <h3>Website Quality</h3>
+
+                    <div class="checklist">
+                        <label><input type="checkbox"><span>Validate HTML documents</span></label>
+                        <label><input type="checkbox"><span>Validate CSS stylesheets</span></label>
+                        <label><input type="checkbox"><span>Test mobile responsiveness</span></label>
+                        <label><input type="checkbox"><span>Check all internal links</span></label>
+                        <label><input type="checkbox"><span>Check all external links</span></label>
+                        <label><input type="checkbox"><span>Optimize images and media</span></label>
+                        <label><input type="checkbox"><span>Test keyboard accessibility</span></label>
+                        <label><input type="checkbox"><span>Check browser compatibility</span></label>
+                    </div>
+
+                </article>
+            </div>
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+                    <h3>Deployment and Security</h3>
+
+                    <div class="checklist">
+                        <label><input type="checkbox"><span>Create a Git repository</span></label>
+                        <label><input type="checkbox"><span>Remove sensitive information</span></label>
+                        <label><input type="checkbox"><span>Verify file paths and filenames</span></label>
+                        <label><input type="checkbox"><span>Configure the hosting platform</span></label>
+                        <label><input type="checkbox"><span>Confirm hosting plan eligibility</span></label>
+                        <label><input type="checkbox"><span>Verify HTTPS on the live website</span></label>
+                        <label><input type="checkbox"><span>Test the deployed website</span></label>
+                        <label><input type="checkbox"><span>Keep a backup of project files</span></label>
+                    </div>
+
+                </article>
+            </div>
+
+        </div>
+
+        <p class="mt-3">Checklist selections are not permanently saved.</p>
+
+    </section>
+
+    <!-- HOSTING PLATFORMS -->
+
+    <section class="section">
+
+        <span class="eyebrow">STEP 02 / PUBLISH</span>
+        <h2>Choose your hosting platform.</h2>
+
+        <div class="row g-4">
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+
+                    <span class="tag">Recommended for static websites</span>
+
+                    <h3>GitHub Pages</h3>
+
+                    <p>Ideal for HTML, CSS and Bootstrap websites.</p>
+
+                    <ol>
+                        <li>Create a public GitHub repository.</li>
+                        <li>Upload your website files.</li>
+                        <li>Ensure the homepage is named zerostack.html.</li>
+                        <li>Open repository Settings.</li>
+                        <li>Select Pages from the sidebar.</li>
+                        <li>Choose Deploy from a branch.</li>
+                        <li>Select the main branch and root folder.</li>
+                        <li>Save and wait for successful deployment.</li>
+                        <li>Open the published website URL.</li>
+                    </ol>
+
+                    <div class="terminal mt-4">
+                        <pre>project/
+├── zerostack.html
+├── zerostack.css
+└── images/
+
+<span>Deployment source: main / root</span></pre>
+                    </div>
+
+                    <a class="arrow mt-4" href="https://docs.github.com/en/pages" target="_blank" rel="noopener noreferrer">Official GitHub Pages guide ↗</a>
+
+                </article>
+            </div>
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+
+                    <span class="tag">Personal frontend projects</span>
+
+                    <h3>Vercel</h3>
+
+                    <p>Suitable for modern frontend frameworks and supported serverless applications.</p>
+
+                    <ol>
+                        <li>Upload your project to GitHub.</li>
+                        <li>Create a Vercel account.</li>
+                        <li>Import your Git repository.</li>
+                        <li>Select the appropriate framework preset.</li>
+                        <li>Configure build and output settings.</li>
+                        <li>Add server-side environment variables if needed.</li>
+                        <li>Click Deploy.</li>
+                        <li>Verify the generated website URL.</li>
+                    </ol>
+
+                    <div class="terminal mt-4">
+                        <pre>GitHub Repository
+    |
+Vercel Build
+    |
+Deployment
+    |
+<span>your-project.vercel.app</span></pre>
+                    </div>
+
+                    <a class="arrow mt-4" href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer">Official Vercel guide ↗</a>
+
+                </article>
+            </div>
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+
+                    <span class="tag">Static and frontend websites</span>
+
+                    <h3>Netlify</h3>
+
+                    <p>Publish a static website using Git integration or manual deployment.</p>
+
+                    <ol>
+                        <li>Create a Netlify account.</li>
+                        <li>Choose to add a new project.</li>
+                        <li>Import a Git repository or use manual deployment.</li>
+                        <li>Configure the publish directory if necessary.</li>
+                        <li>Deploy your project.</li>
+                        <li>Open and test the published website.</li>
+                    </ol>
+
+                    <a class="arrow mt-4" href="https://docs.netlify.com/" target="_blank" rel="noopener noreferrer">Official Netlify guide ↗</a>
+
+                </article>
+            </div>
+
+            <div class="col-lg-6">
+                <article class="panel h-100">
+
+                    <span class="tag">Global static delivery</span>
+
+                    <h3>Cloudflare Pages</h3>
+
+                    <p>Deploy static websites through Git integration or direct uploads.</p>
+
+                    <ol>
+                        <li>Create a Cloudflare account.</li>
+                        <li>Open the Workers and Pages dashboard.</li>
+                        <li>Create a Pages project.</li>
+                        <li>Connect your Git repository or upload files.</li>
+                        <li>Configure build settings when required.</li>
+                        <li>Deploy and verify your website.</li>
+                    </ol>
+
+                    <a class="arrow mt-4" href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener noreferrer">Official Cloudflare guide ↗</a>
+
+                </article>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VALIDATION -->
+
+    <section class="section">
+
+        <span class="eyebrow">STEP 03 / VALIDATE</span>
+        <h2>Professional testing tools.</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <article class="panel h-100">
+                    <h3>HTML Validator</h3>
+                    <p>Check HTML markup for structural and syntax errors.</p>
+                    <a class="arrow" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">Validate HTML ↗</a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="panel h-100">
+                    <h3>CSS Validator</h3>
+                    <p>Identify invalid CSS declarations and syntax errors.</p>
+                    <a class="arrow" href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">Validate CSS ↗</a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="panel h-100">
+                    <h3>PageSpeed Insights</h3>
+                    <p>Analyze website performance and optimization opportunities.</p>
+                    <a class="arrow" href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer">Test performance ↗</a>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <article class="panel h-100">
+                    <h3>WAVE</h3>
+                    <p>Identify potential web accessibility issues.</p>
+                    <a class="arrow" href="https://wave.webaim.org/" target="_blank" rel="noopener noreferrer">Test accessibility ↗</a>
+                </article>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TROUBLESHOOTING -->
+
+    <section class="section">
+
+        <span class="eyebrow">STEP 04 / TROUBLESHOOT</span>
+        <h2>Common deployment problems.</h2>
+
+        <details>
+            <summary>My website shows a 404 error.</summary>
+            <p>
+                Verify that deployment completed successfully.
+                Check the published URL, branch and directory.
+                Ensure zerostack.html exists in the configured publishing folder.
+            </p>
+        </details>
+
+        <details>
+            <summary>CSS is not loading on the live website.</summary>
+            <p>
+                Check the stylesheet path and filename capitalization.
+                Use correct relative paths and confirm that the CSS file
+                was uploaded to the repository.
+            </p>
+        </details>
+
+        <details>
+            <summary>Images are not displaying.</summary>
+            <p>
+                Verify image filenames, extensions and relative paths.
+                Open browser Developer Tools and check for failed
+                requests in the Network tab.
+            </p>
+        </details>
+
+        <details>
+            <summary>My latest changes are not visible.</summary>
+            <p>
+                Confirm that the changes were committed and deployed.
+                Wait for the deployment workflow to finish, then use
+                Ctrl + F5 to reload the website.
+            </p>
+        </details>
+
+        <details>
+            <summary>My website looks different on mobile devices.</summary>
+            <p>
+                Check the viewport meta tag, Bootstrap grid classes,
+                media queries and fixed-width elements. Test the website
+                using browser responsive design tools.
+            </p>
+        </details>
+
+        <details>
+            <summary>Can GitHub Pages run backend code?</summary>
+            <p>
+                GitHub Pages provides static website hosting.
+                It does not execute PHP, Python or Node.js backend servers.
+                A separate backend hosting service is required.
+            </p>
+        </details>
+
+        <details>
+            <summary>Can I put API keys inside my HTML file?</summary>
+            <p>
+                Secret API keys must never be included in publicly accessible
+                HTML, CSS or browser-side source code. Use a secure backend
+                when a service requires confidential credentials.
+            </p>
+        </details>
+
+    </section>
+
+    <section class="banner">
+        <div>
+            <h2>Ready to go live?</h2>
+            <p>Publish your static website and share your work with the world.</p>
+        </div>
+        <a class="primary" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">Open GitHub Pages ↗</a>
+    </section>
+
+</main>
+
+<footer class="container footer">
+    <div>
+        <a class="brand" href="zerostack.html">ZeroStack<span class="accent">.</span></a>
+        <p>Build more. Spend nothing.</p>
+    </div>
+    <div>Always verify current hosting limits.</div>
+    <a href="about.html">About ZeroStack →</a>
+</footer>
+
+</body>
+</html>
